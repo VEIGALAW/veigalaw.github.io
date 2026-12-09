@@ -1,5 +1,5 @@
-# Painéis Veiga Partners
+# veigalaw.github.io
 
-Página de entrada em https://veigalaw.github.io/ com os links para os painéis internos.
+Os antigos painéis e o protótipo da intranet saíram daqui em 09/12/2026. Tudo isso agora mora em https://intranet.veiga.law.
 
-Para incluir um painel novo, acrescente um item na lista `PAINEIS` no `index.html`.
+O `robots.txt` fica na raiz porque aponta o sitemap do Diário Tributário (https://veigalaw.github.io/diario-tributario/).
